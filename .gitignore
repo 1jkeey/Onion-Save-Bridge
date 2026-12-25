@@ -1,0 +1,6 @@
+SafetyBackups/
+*.exe
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
