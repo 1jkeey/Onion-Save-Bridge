@@ -1,0 +1,42 @@
+[
+  {
+    "id": "stellar_blade",
+    "name": "Stellar Blade",
+    "ps5_title_ids": ["PPSA13197", "PPSA13196", "PPSA13198"],
+    "pc_save_path": "%LOCALAPPDATA%\\SB\\Saved\\SaveGames\\*",
+    "save_extension": "*.sav",
+    "notes": "Сейвы UE4 (.sav). Если игра в Steam перезаписывает чужой сейв из облака, временно отключите Steam Cloud перед первым запуском."
+  },
+  {
+    "id": "silent_hill_2",
+    "name": "Silent Hill 2 Remake",
+    "ps5_title_ids": ["PPSA08709", "PPSA08710"],
+    "pc_save_path": "%LOCALAPPDATA%\\SilentHill2\\Saved\\SaveGames\\*",
+    "save_extension": "*.sav",
+    "notes": "Сейвы UE5 (.sav). Переносите вместе с системным файлом настроек/профиля, если он есть в папке."
+  },
+  {
+    "id": "hogwarts_legacy",
+    "name": "Hogwarts Legacy",
+    "ps5_title_ids": ["PPSA01593", "PPSA01592", "PPSA05995"],
+    "pc_save_path": "%LOCALAPPDATA%\\Hogwarts Legacy\\Saved\\SaveGames\\*",
+    "save_extension": "*.sav",
+    "notes": "Сейвы UE4 (.sav). Полная совместимость слотов HL-00-00.sav."
+  },
+  {
+    "id": "black_myth_wukong",
+    "name": "Black Myth: Wukong",
+    "ps5_title_ids": ["PPSA21808", "PPSA21807"],
+    "pc_save_path": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\BlackMythWukong\\b1\\Saved\\SaveGames\\*",
+    "save_extension": "*.sav",
+    "notes": "На ПК сейвы лежат в папке самой игры (b1\\Saved\\SaveGames\\<SteamID>). Если игра стоит на другом диске, укажите путь вручную."
+  },
+  {
+    "id": "lies_of_p",
+    "name": "Lies of P",
+    "ps5_title_ids": ["PPSA10261", "PPSA10260"],
+    "pc_save_path": "%ProgramFiles(x86)%\\Steam\\steamapps\\common\\Lies of P\\LiesofP\\Saved\\SaveGames\\*",
+    "save_extension": "*.sav",
+    "notes": "Сейвы UE4 (.sav) находятся в директории установленной игры (LiesofP\\Saved\\SaveGames\\<SteamID>)."
+  }
+]
